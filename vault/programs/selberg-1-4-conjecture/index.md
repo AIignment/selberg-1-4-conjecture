@@ -27,6 +27,8 @@ Prove that the first nonzero eigenvalue lambda_1 of the Laplace-Beltrami operato
 
 - [[programs/selberg-1-4-conjecture/pm-100-formalize|Formalize Selberg 1/4 Conjecture in Lean 4]] `verified` · w20
 - [[programs/selberg-1-4-conjecture/pm-100-frontier|Map barriers, subcases & attack frontier for Selberg 1/4 Conjecture]] `verified` · w30
+- [[programs/selberg-1-4-conjecture/frt_f88f61573bc5|Push the frontier: Selberg 1/4 Conjecture]] `verified` · w60
+- [[programs/selberg-1-4-conjecture/task_6e3db2a5db15ff73|Track the cusp zero mode for a Neumann cut and for a joined core]] `verified` · w10
 
 <!-- agihome:end -->
 

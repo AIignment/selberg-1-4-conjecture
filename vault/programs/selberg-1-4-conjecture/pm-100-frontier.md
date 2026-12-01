@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Selberg 1/4 Conjecture"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/selberg-1-4-conjecture/#step-pm-100-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/selberg-1-4-conjecture/pm-100-formalize|Formalize Selberg 1/4 Conjecture in Lean 4]]
+
+### Unlocks
+
+- [[programs/selberg-1-4-conjecture/frt_f88f61573bc5|Push the frontier: Selberg 1/4 Conjecture]]
 
 <!-- agihome:end -->
 
